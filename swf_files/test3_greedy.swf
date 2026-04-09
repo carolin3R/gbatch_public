@@ -1,0 +1,17 @@
+; Version: 2.2
+; Computer: Fake lol 
+; Installation: Princeton, NJ
+; Acknowledge: anonymous
+; Conversion: Caroline Rasmussen (cr3730@princeton.edu) 16 Nov 2025
+; MaxJobs: 10
+; MaxRecords: 10
+; Preemption: No
+; UnixStartTime: 1763316671
+; TimeZoneString: America/New_York
+; StartTime: Sun Nov 16 18:12:33 EST 2025
+; EndTime:   Sun Nov 16 19:12:33 EST 2025
+; MaxNodes: 100
+; MaxProcs: 100
+; Note: uses the EASY scheduler
+;   0.       1.    2          3       4      5.    6     7       8       9.  10.11  12. 13. 14.15 16 17
+    1        0000    300      3600    5     -1    -1    20      2000    -1  1  101  17  -1 -1 -1 -1 -1
